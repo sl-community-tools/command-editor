@@ -75,6 +75,8 @@ header {
 #welcome { max-width: 60ch; margin: 12vh auto 0; padding: 0 20px; }
 #welcome li { margin: 8px 0; }
 #welcome p { color: var(--muted); }
+#welcome a { color: #00a8fc; }
+#notice { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; }
 
 #workspace {
   flex: 1;
