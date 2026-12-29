@@ -25,4 +25,4 @@ jobs:
       - name: Push to the public repository
         env:
           GIT_SSH_COMMAND: ssh -o StrictHostKeyChecking=accept-new
-        run: git push git@github.com:pedroskzt/slayerLegend-bot-edit-page.git HEAD:main
+        run: git push git@github.com:sl-community-tools/command-editor.git HEAD:main
